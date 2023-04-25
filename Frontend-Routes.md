@@ -43,6 +43,7 @@ This page displays the Product details with its features, price, reviews and rat
 * `GET /products/:id`
 * `POST /products/:id/cart/add`
 * `POST /products/:id/reviews`
+* `POST /products/new`
 * `DELETE /products/:id/reviews`
 * `DELETE /products/:id`
 
@@ -64,10 +65,10 @@ This page displays the Products that the user is selling with the pricing & rati
 
 ## This page displays the products that a user adds to the shopping cart as well as the navigation bar with a login/signup or logout button. Each product has the capability to be added to the cart, as well as being able to be deleted and update (quantity).
 
-* `GET /users/:id/cart`
-* `POST /products/:id/cart/add`
-* `PUT /users/:id/cart`
-* `DELETE /users/:id/cart/products/:id`
+* `GET /cart`
+* `POST /products/:id`
+* `PUT /cart`
+* `DELETE /cart/products/:id`
 
 ### Reviews
 
@@ -85,6 +86,6 @@ This page displays the Products that the user is selling with the pricing & rati
 
 ## This page displays an image of the product as well as a navigation bar with a login/signup or logout button. Each logged in user can load, post and delete an image to a product listing. 
 
-* `GET /products/:id/image`
-* `POST /products/:id/image`
-* `DELETE /image/:id`
+* `GET /products/:id`
+* `POST /products/new`
+* `DELETE /products/:id`
