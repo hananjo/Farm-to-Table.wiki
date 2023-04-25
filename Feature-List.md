@@ -32,4 +32,5 @@ EtsyClone, a Etsy clone, is a website for users to post and purchase products fo
 
 * Logged in users can add an image to a given product.
 * Logged in users can update or delete an image for a product.
+* All users that browsing can view the images on a product.
 
