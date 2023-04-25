@@ -72,3 +72,25 @@
   * When I'm on the  `/products/:id`, or `listings` pages:
     * I can click "Delete" to permanently delete a Product I have posted.
      * So that when the product is sold out, I can go in and delete it 
+
+## Reviews 
+
+### Viewing Reviews
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent Reviews.
+  * When I'm on the `/products/:id` page:
+    * I can view the most recently posted Reviews on a product.
+      * So that I can see whether I want to buy the product as a buyer
+
+### Creating a Review
+* As a logged in user, I want to be able to post a Review on a product.
+  * When I'm on the `/products/:id` page:
+    * I can add a review and rating for a specific product.
+      * So that I can share my opinion on the product I have purchased for other users to see.
+
+### Deleting Products
+
+* As a logged in user, I want to be able to delete my Review by clicking a Delete button associated with the Review on a Product's detail page.
+  * When I'm on the  `/products/:id` page:
+    * I can click "Delete" to permanently delete a Review I have posted.
+      
