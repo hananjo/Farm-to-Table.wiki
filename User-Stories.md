@@ -94,3 +94,7 @@
   * When I'm on the  `/products/:id` page:
     * I can click "Delete" to permanently delete a Review I have posted.
       
+## Product Images
+* As a logged in user, I want to be able to upload and delete images of my product listings by accessing my product's detail page.
+ * In `/products/:id` that I own, I should be able to click on either an "Upload Image" button or a "Delete Image" button.
+  * Lastly, any user should be able to see a product's images inside `/products/:id` but only the logged in user that owns the product can add or delete product images.
