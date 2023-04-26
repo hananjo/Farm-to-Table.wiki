@@ -98,3 +98,31 @@
 * As a logged in user, I want to be able to upload and delete images of my product listings by accessing my product's detail page.
  * In `/products/:id` that I own, I should be able to click on either an "Upload Image" button or a "Delete Image" button.
   * Lastly, any user should be able to see a product's images inside `/products/:id` but only the logged in user that owns the product can add or delete product images.
+
+## Shopping Cart
+
+### Viewing the Cart
+
+* As a logged in _or_ logged out user, I want to be able to view my specific cart containing products I added.
+  * When I'm on the `/cart` page:
+    * I can view all the products I added.
+      * So that I can view a separate list of items I want to buy
+    * I can click on any product to go to it’s details page
+     * So that I can get more details about it
+  *When I’m on the ‘/products/:id’ page:
+    *I want to be able to add products into my cart
+     *So that I can add them to a separate list of items I want to buy
+
+### Updating the Cart
+
+* As a logged in user, I want to be able to edit my cart by changing the quantity
+  * When I'm on the `/cart` page:
+    * I can change the quantity of each product in my cart
+      * So that I can buy more or less of any product
+
+### Deleting Products from the Cart
+
+* As a logged in user, I want to be able to delete my Products from my cart by clicking a Delete button associated with the Product in the cart.
+  * When I'm on the `/cart` page:
+    * I can delete products from my cart
+     * So that I can get rid of products that I change my mind about
